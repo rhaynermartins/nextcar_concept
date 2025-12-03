@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Acesso ao Sistema</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="assets/css/styles.css">
+    
+    <style>
+        body {
+            background: linear-gradient(rgba(0, 0, 0, 0.85), rgba(0, 0, 0, 0.85)), url('assets/imagens/login.jpg');
+            background-color: #080808;    
+            background-size: cover;     
+            background-position: center;  
+            background-attachment: fixed; 
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            font-family: 'Segoe UI', Arial, sans-serif;
+            margin: 0;
+        }
+
+        .simple-header {
+            background: transparent; 
+            padding: 20px 0;
+            height: 60px; 
+        }
+
+        .simple-footer {
+            background: transparent; 
+            text-align: center;
+            padding: 20px;
+            color: #aaa; 
+            font-size: 0.8rem;
+            border: none;
+        }
+
+        .main-wrapper {
+            flex: 1;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 20px;
+        }
+
+        .login-card {
+            width: 100%;
+            max-width: 420px;
+            border: none;
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 15px 35px rgba(0, 0, 0, 0.8); 
+            background: transparent; 
+        }
+        
+        .login-header {
+            background: #111;
+            padding: 40px 30px;
+            text-align: center;
+            border-bottom: 4px solid #0d6efd; 
+        }
+        
+        .card-body-white {
+            background: white;
+        }
+
+        .login-logo {
+            max-height: 100px;
+            margin-bottom: 15px;
+            display: block;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .login-header h3 {
+            color: white;
+            font-weight: 600;
+            font-size: 1.5rem;
+            margin: 0;
+        }
+
+        .login-header p {
+            color: #888;
+            font-size: 0.9rem;
+            margin-top: 5px;
+        }
+
+        .nav-tabs {
+            border-bottom: 1px solid #eee;
+        }
+
+        .nav-tabs .nav-link {
+            color: #777;
+            font-weight: 600;
+            padding: 15px;
+            border: none;
+            width: 100%;
+            transition: 0.3s;
+        }
+
+        .nav-tabs .nav-link.active {
+            color: #0d6efd;
+            border-bottom: 3px solid #0d6efd;
+            background: transparent;
+        }
+
+        .nav-tabs .nav-link:hover {
+            color: #0d6efd;
+            background: #f9f9f9;
+        }
+
+        .input-group-text {
+            background: #f8f9fa;
+            border-right: none;
+            color: #666;
+        }
+        
+        .form-control {
+            background: #f8f9fa !important;
+            color: #333 !important;         
+            border-left: none;
+            padding: 12px;
+            border: 1px solid #ced4da;    
+        }
+
+        .form-control:focus {
+            background: #fff !important;
+            color: #333 !important;        
+            border-color: #0d6efd;
+            box-shadow: none;
+        }
+        
+        .form-control:focus + .input-group-text,
+        .input-group-text:has(+ .form-control:focus) {
+            background: #fff;
+            border-color: #0d6efd;
+            color: #0d6efd;
+        }
+
+        .btn-custom {
+            padding: 12px;
+            font-weight: bold;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            border-radius: 6px;
+        }
+
+        .card-footer {
+            background: #f8f9fa;
+        }
+
+    </style>
+</head>
+<body>
+
+    <header class="simple-header">
+    </header>
+
+    <div class="main-wrapper">
+        
+        <div class="card login-card">
+            
+            <div class="login-header">
+                <img src="assets/imagens/logo-fundo.png" alt="Logo Next Car" class="login-logo">
+                
+                <h3>Bem-vindo!</h3>
+                <p class="mb-0">Faça login para continuar</p>
+            </div>
+
+            <div class="card-body card-body-white p-0">
+                <ul class="nav nav-tabs nav-fill" id="loginTabs" role="tablist">
+                    <li class="nav-item" role="presentation">
+                        <button class="nav-link active" id="login-tab" data-bs-toggle="tab" data-bs-target="#login-pane" type="button">Entrar</button>
+                    </li>
+                    <li class="nav-item" role="presentation">
+                        <button class="nav-link" id="register-tab" data-bs-toggle="tab" data-bs-target="#register-pane" type="button">Criar Conta</button>
+                    </li>
+                </ul>
+
+                <div class="tab-content p-4">
+                    
+                    <div class="tab-pane fade show active" id="login-pane" role="tabpanel">
+                        <form id="form-login">
+                            <div class="mb-3">
+                                <label class="form-label text-muted small fw-bold">Usuário</label>
+                                <div class="input-group">
+                                    <span class="input-group-text"><i class="bi bi-person"></i></span>
+                                    <input type="text" class="form-control" id="login-user" placeholder="Seu login" required>
+                                </div>
+                            </div>
+                            <div class="mb-4">
+                                <label class="form-label text-muted small fw-bold">Senha</label>
+                                <div class="input-group">
+                                    <span class="input-group-text"><i class="bi bi-lock"></i></span>
+                                    <input type="password" class="form-control" id="login-pass" placeholder="••••••" required>
+                                </div>
+                            </div>
+                            <div class="d-grid">
+                                <button type="submit" class="btn btn-primary btn-custom">Entrar</button>
+                            </div>
+                        </form>
+                    </div>
+
+                    <div class="tab-pane fade" id="register-pane" role="tabpanel">
+                        <form id="form-register">
+                            <div class="mb-3">
+                                <label class="form-label text-muted small fw-bold">Nome</label>
+                                <input type="text" class="form-control" id="reg-nome" required>
+                            </div>
+                            <div class="mb-3">
+                                <label class="form-label text-muted small fw-bold">E-Mail</label>
+                                <input type="email" class="form-control" id="reg-email" required>
+                            </div>
+                            <div class="row">
+                                <div class="col-6 mb-3">
+                                    <label class="form-label text-muted small fw-bold">Usuário</label>
+                                    <input type="text" class="form-control" id="reg-user" required>
+                                </div>
+                                <div class="col-6 mb-3">
+                                    <label class="form-label text-muted small fw-bold">Senha</label>
+                                    <input type="password" class="form-control" id="reg-pass" required>
+                                </div>
+                            </div>
+                            <div class="d-grid mt-2">
+                                <button type="submit" class="btn btn-dark btn-custom">Cadastrar</button>
+                            </div>
+                        </form>
+                    </div>
+
+                </div>
+            </div>
+            
+            <div class="card-footer bg-light text-center py-3 border-top">
+                <a href="index.html" class="text-decoration-none small text-muted">Voltar para Home</a>
+            </div>
+        </div>
+
+    </div>
+
+    <footer class="simple-footer">
+        &copy; 2025 - Vistoria de Carros Online
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="assets/scripts/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,270 @@
+{
+  "usuarios": [
+    {
+      "id": "187cb7e5-e097-4224-8bc7-b610c855e2b1",
+      "login": "admin",
+      "senha": "123",
+      "nome": "Administrador do Sistema",
+      "email": "admin@abc.com",
+      "admin": true,
+      "favoritos": []
+    },
+    {
+      "id": "ec37c83d-4b7f-458d-9e10-3fda7d37cd3e",
+      "login": "user",
+      "senha": "123",
+      "nome": "Usuario Comum",
+      "email": "user@abc.com",
+      "admin": false,
+      "favoritos": []
+    }
+  ],
+  "carros": [
+    {
+      "id": "1",
+      "emDestaque": true,
+      "destaqueTexto": "Um clássico brasileiro que encerrou sua trajetória com simplicidade, economia e confiabilidade.",
+      "modelo": "Fiat Uno",
+      "dataLancamento": "2020-11-20",
+      "preco": 85000,
+      "ano": 2021,
+      "motor": "1.0 Firefly",
+      "potencia": "77 cv",
+      "torque": "10,9 kgfm",
+      "cambio": "Manual de 5 marchas",
+      "consumoCidade": "9,1 km/l (etanol)",
+      "consumoEstrada": "10,6 km/l (etanol)",
+      "problema": "Desgaste prematuro da embreagem.",
+      "imagem": "assets/imagens/uno.jpg",
+      "descricao": "O Fiat Uno é um clássico popular no Brasil. Compacto, econômico e prático para o dia a dia. Ideal para quem busca simplicidade e baixo custo de uso.",
+      "pontosPositivos": "Baixo custo de manutenção, agilidade no trânsito urbano, bom consumo de combustível.",
+      "pontosNegativos": "Acabamento interno simples, pouco espaço para passageiros no banco de trás.",
+      "galeria": [
+        {
+          "src": "assets/imagens/fiatuno1.png",
+          "legenda": "Vista Frontal"
+        },
+        {
+          "src": "assets/imagens/fiatuno3.png",
+          "legenda": "Vista Lateral"
+        },
+        {
+          "src": "assets/imagens/fiatuno2.png",
+          "legenda": "Vista Traseira"
+        },
+        {
+          "src": "assets/imagens/fiatuno4.png",
+          "legenda": "Painel e Interior"
+        }
+      ]
+    },
+    {
+      "id": "2",
+      "emDestaque": true,
+      "destaqueTexto": "Elegante e potente, mas com histórico de falhas no câmbio que podem comprometer a confiabilidade.",
+      "modelo": "Ford Fusion",
+      "dataLancamento": "2011-08-17",
+      "preco": 47000,
+      "ano": 2012,
+      "motor": "3.0 V6 Duratec",
+      "potencia": "243 cv",
+      "torque": "30,8 kgfm",
+      "cambio": "Automático de 6 marchas",
+      "consumoCidade": "7,3 km/l (gasolina)",
+      "consumoEstrada": "11,1 km/l (gasolina)",
+      "problema": "Alto consumo de combustível.",
+      "imagem": "assets/imagens/fusion.jpg",
+      "descricao": "O Ford Fusion é um sedan de luxo e tecnológico, com ótimo espaço interno. Excelente para quem valoriza conforto e suavidade ao dirigir.",
+      "pontosPositivos": "Design elegante, motor potente, alto nível de conforto e tecnologia.",
+      "pontosNegativos": "Manutenção cara, consumo elevado de combustível, desvalorização acentuada.",
+      "galeria": [
+        {
+          "src": "assets/imagens/fusion1.png",
+          "legenda": "Vista Frontal"
+        },
+        {
+          "src": "assets/imagens/fusion3.png",
+          "legenda": "Vista Lateral"
+        },
+        {
+          "src": "assets/imagens/fusion2.png",
+          "legenda": "Vista Traseira"
+        },
+        {
+          "src": "assets/imagens/fusion4.png",
+          "legenda": "Painel e Interior"
+        }
+      ]
+    },
+    {
+      "id": "3",
+      "emDestaque": true,
+      "destaqueTexto": "Charme e design italiano, mas com o um câmbio automatizado que exige atenção.",
+      "modelo": "Fiat 500",
+      "dataLancamento": "2017-08-10",
+      "preco": 70000,
+      "ano": 2017,
+      "motor": "1.4 MultiAir",
+      "potencia": "88 cv",
+      "torque": "12,5 kgfm (etanol)",
+      "cambio": "Manual de 5 marchas",
+      "consumoCidade": "8,0 km/l (etanol)",
+      "consumoEstrada": "9,0 km/l (etanol)",
+      "problema": "Caixa de velocidades Dualogic problemática.",
+      "imagem": "assets/imagens/500.jpg",
+      "descricao": "O Fiat 500 é um carro compacto, estiloso, e com design retrô, perfeito para quem busca personalidade e facilidade de manobra.",
+      "pontosPositivos": "Estilo icônico, fácil de manobrar e estacionar, agilidade na cidade.",
+      "pontosNegativos": "Caixa Dualogic problemática, espaço interno limitado, porta-malas pequeno.",
+      "galeria": [
+        {
+          "src": "assets/imagens/500fiat1.png",
+          "legenda": "Vista Frontal"
+        },
+        {
+          "src": "assets/imagens/500fiat2.jpg",
+          "legenda": "Vista Lateral"
+        },
+        {
+          "src": "assets/imagens/500fiat3.png",
+          "legenda": "Vista Traseira"
+        },
+        {
+          "src": "assets/imagens/500fiat4.png",
+          "legenda": "Painel e Interior"
+        }
+      ]
+    },
+    {
+      "id": "4",
+      "emDestaque": true,
+      "destaqueTexto": "Tecnologia de ponta e eficiência híbrida definem o novo SUV da marca.",
+      "modelo": "Honda Prologue",
+      "dataLancamento": "2025-11-15",
+      "preco": 270000,
+      "ano": 2026,
+      "motor": "Elétrico Dual Motor",
+      "potencia": "288 cv",
+      "torque": "45,9 kgfm",
+      "cambio": "Automático de uma marcha (EV)",
+      "consumoCidade": "Autonomia estimada de 480 km",
+      "consumoEstrada": "Autonomia estimada de 500 km",
+      "problema": "Ainda não há histórico de problemas conhecidos, modelo inédito.",
+      "imagem": "assets/imagens/honda_prologue.jpg",
+      "descricao": "O Honda Prologue 2026 é o primeiro SUV 100% elétrico da marca japonesa desenvolvido em parceria com a General Motors. Oferece tecnologia avançada, conectividade total e design moderno, voltado para o público que busca eficiência e sustentabilidade sem abrir mão de conforto e desempenho.",
+      "pontosPositivos": "Design moderno, autonomia elevada, interior tecnológico e silencioso, foco em sustentabilidade.",
+      "pontosNegativos": "Preço elevado, infraestrutura de recarga limitada no Brasil, manutenção inicial incerta.",
+      "galeria": [
+        {
+          "src": "assets/imagens/honda_prologue1.jpg",
+          "legenda": "Vista Frontal"
+        },
+        {
+          "src": "assets/imagens/honda_prologue2.jpg",
+          "legenda": "Vista Lateral"
+        },
+        {
+          "src": "assets/imagens/honda_prologue3.jpg",
+          "legenda": "Vista Traseira"
+        },
+        {
+          "src": "assets/imagens/honda_prologue4.jpg",
+          "legenda": "Interior e Painel"
+        }
+      ]
+    },
+    {
+      "id": "5",
+      "emDestaque": true,
+      "destaqueTexto": "Tecnologia de ponta e visual arrojado: o novo SUV elétrico que promete redefinir a mobilidade urbana.",
+      "modelo": "Chevrolet Equinox EV",
+      "dataLancamento": "2025-11-10",
+      "preco": 280000,
+      "ano": 2026,
+      "motor": "Elétrico 210 kW (equivalente a 285 cv)",
+      "potencia": "285 cv (estimado)",
+      "torque": "46,0 kgfm (instantâneo)",
+      "cambio": "Automático, transmissão direta (EV)",
+      "consumoCidade": "Autonomia de 470 km (estimada)",
+      "consumoEstrada": "Autonomia de 490 km (estimada)",
+      "problema": "Como é um modelo ainda inédito, possíveis desafios serão relacionados à rede de recarga e custo das baterias.",
+      "imagem": "assets/imagens/equinox-ev.jpeg",
+      "descricao": "O Chevrolet Equinox EV representa a nova geração de SUVs elétricos da marca, combinando design moderno, desempenho robusto e autonomia competitiva. Focado na eficiência e na conectividade, o modelo chegará ao mercado com o novo sistema Ultium da GM e interior totalmente digital.",
+      "pontosPositivos": "Design moderno, motorização elétrica potente, interior tecnológico, autonomia acima da média.",
+      "pontosNegativos": "Preço elevado, infraestrutura de recarga ainda limitada, custos de manutenção incertos.",
+      "galeria": [
+        {
+          "src": "assets/imagens/equinoxev1.jpg",
+          "legenda": "Vista Frontal"
+        },
+        {
+          "src": "assets/imagens/equinoxev2.jpg",
+          "legenda": "Vista Lateral"
+        },
+        {
+          "src": "assets/imagens/equinoxev3.jpg",
+          "legenda": "Painel e Interior"
+        },
+        {
+          "src": "assets/imagens/equinoxev4.jpg",
+          "legenda": "Traseira Iluminada"
+        }
+      ]
+    },
+    {
+      "id": "6",
+      "emDestaque": true,
+      "destaqueTexto": "Confortável e sofisticado, porém conhecido pelo problema crônico de superaquecimento.",
+      "modelo": "Chevrolet Cruze",
+      "dataLancamento": "2013-09-15",
+      "preco": 50000,
+      "ano": 2014,
+      "motor": "1.8 Ecotec",
+      "potencia": "144 cv",
+      "torque": "18,9 kgfm (etanol)",
+      "cambio": "Automático de 6 marchas",
+      "consumoCidade": "6,9 km/l (etanol)",
+      "consumoEstrada": "9,9 km/l (etanol)",
+      "problema": "Sobreaquecimento do motor.",
+      "imagem": "assets/imagens/cruze.jpg",
+      "descricao": "O Chevrolet Cruze de primeira geração...",
+      "pontosPositivos": "Bom pacote de equipamentos, design moderno, confortável para dirigir.",
+      "pontosNegativos": "Risco de sobreaquecimento do motor, consumo de combustível poderia ser melhor.",
+      "galeria": [
+        {
+          "src": "assets/imagens/foto2cruze.jpg",
+          "legenda": "Vista Frontal"
+        },
+        {
+          "src": "assets/imagens/foto3cruze.jpg",
+          "legenda": "Vista Lateral"
+        },
+        {
+          "src": "assets/imagens/foto1cruze.jpg",
+          "legenda": "Painel e Interior"
+        },
+        {
+          "src": "assets/imagens/foto4cruze.jpg",
+          "legenda": "Painel de instrumentos"
+        }
+      ]
+    },
+    {
+      "id": "ca34",
+      "modelo": "Chevrolet Silverado",
+      "preco": 520000,
+      "ano": 2022,
+      "dataLancamento": "2025-11-20",
+      "imagem": "assets/imagens/silverado.jpg",
+      "problema": "Alto consumo de combustível e custo elevado de manutenção.",
+      "descricao": "A Chevrolet Silverado 2022 é uma picape de grande porte que combina robustez, luxo e alta tecnologia. Equipada com um potente motor V8 e transmissão automática de 10 marchas, oferece desempenho impressionante tanto em estrada quanto fora dela. Seu interior sofisticado e o pacote de segurança avançado elevam o padrão do segmento.",
+      "motor": "5.3 V8 Gasolina",
+      "potencia": "360 cv",
+      "torque": "52,9 kgfm",
+      "cambio": "Automático de 10 marchas",
+      "consumoCidade": "5,5 km/l (gasolina)",
+      "consumoEstrada": "7,5 km/l (gasolina)",
+      "pontosPositivos": "Potência e torque excepcionais, conforto interno elevado, alto nível de tecnologia e segurança.",
+      "pontosNegativos": "Consumo elevado, tamanho que dificulta o uso urbano e preço alto."
+    }
+  ]
+}

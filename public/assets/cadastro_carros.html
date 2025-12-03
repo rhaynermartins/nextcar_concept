@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cadastro de Veículo</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/styles.css">
+  <style>
+    #form-cadastro {
+      background: white;
+      padding: 25px;
+      border-radius: 10px;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    }
+    #form-cadastro div {
+      margin-bottom: 15px;
+    }
+    #form-cadastro label {
+      font-weight: bold;
+      margin-bottom: 5px;
+      display: block;
+    }
+    #form-cadastro input,
+    #form-cadastro textarea {
+      width: 100%;
+      padding: 8px;
+      border: 1px solid #ccc;
+      border-radius: 5px;
+    }
+    #form-cadastro button {
+      background: #0d6efd;
+      color: white;
+      border: none;
+      padding: 10px 15px;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+  </style>
+</head>
+<body>
+
+  <header id="header-container" class="header"></header>
+
+  <main class="main container-fluid">
+    <nav id="sidebar-container" class="sidebar"></nav>
+    
+    <section id="main-content-container" class="cars">
+      <h2>Cadastrar / Editar Veículo</h2>
+      
+      <form id="form-cadastro">
+        <input type="hidden" id="carro-id">
+        
+        <div>
+          <label for="modelo">Modelo:</label>
+          <input type="text" id="modelo" required>
+        </div>
+        <div>
+          <label for="preco">Preço:</label>
+          <input type="number" id="preco" required>
+        </div>
+        <div>
+          <label for="ano">Ano:</label>
+          <input type="number" id="ano" required>
+        </div>
+        
+        <div>
+            <label for="dataLancamento">Data de Lançamento:</label>
+            <input type="date" id="dataLancamento">
+        </div>
+        
+        <div>
+          <label for="imagem">URL da Imagem:</label>
+          <input type="text" id="imagem" placeholder="Ex: imagens/novo-carro.jpg" required>
+        </div>
+        <div>
+          <label for="problema">Problema Crônico:</label>
+          <input type="text" id="problema">
+        </div>
+        <div>
+          <label for="descricao">Descrição:</label>
+          <textarea id="descricao" rows="3"></textarea>
+        </div>
+        <div>
+            <label for="motor">Motor:</label>
+            <input type="text" id="motor">
+        </div>
+        <div>
+            <label for="potencia">Potência:</label>
+            <input type="text" id="potencia">
+        </div>
+        <div>
+            <label for="torque">Torque:</label>
+            <input type="text" id="torque">
+        </div>
+        <div>
+            <label for="cambio">Câmbio:</label>
+            <input type="text" id="cambio">
+        </div>
+        <div>
+            <label for="consumoCidade">Consumo (Cidade):</label>
+            <input type="text" id="consumoCidade">
+        </div>
+        <div>
+            <label for="consumoEstrada">Consumo (Estrada):</label>
+            <input type="text" id="consumoEstrada">
+        </div>
+        <div>
+            <label for="pontosPositivos">Pontos Positivos:</label>
+            <textarea id="pontosPositivos" rows="2"></textarea>
+        </div>
+        <div>
+            <label for="pontosNegativos">Pontos Negativos:</label>
+            <textarea id="pontosNegativos" rows="2"></textarea>
+        </div>
+
+        <button type="submit">Salvar Veículo</button>
+      </form>
+
+    </section>
+    
+    <aside id="right-column-container"></aside>
+  </main>
+
+  <footer id="footer-container" class="footer"></footer>
+
+  <script src="assets/scripts/app.js"></script>
+</body>
+</html>
